@@ -1,0 +1,16 @@
+[package]
+name = "ansi2utf8"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+derive_more = { version = "2.0.1", features = ["from", "display"] }
+clap = { version = "4.5.39", features = ["derive"] }
+tracing = "0.1.40"
+tracing-subscriber = "0.3.19"
+encoding_rs = "0.8.35"
+chardetng = "0.1.17"
+walkdir = "2.5.0"
+
+[dev-dependencies]
+tempfile = "3.20.0"
